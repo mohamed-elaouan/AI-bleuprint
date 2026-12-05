@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1200" viewBox="0 0 800 1200">
+  <!-- PLACEHOLDER COVER — replace with the original e-book cover (see src/config.ts) -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0" stop-color="#101A4A"/>
+      <stop offset="0.55" stop-color="#0A1033"/>
+      <stop offset="1" stop-color="#060918"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.78" cy="0.3" r="0.6">
+      <stop offset="0" stop-color="#3B5BFF" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#3B5BFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0.15" cy="0.62" r="0.5">
+      <stop offset="0" stop-color="#7C5CFF" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#7C5CFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#C9D2FF"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5B78FF"/>
+      <stop offset="1" stop-color="#9C85FF"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#FFFFFF" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="800" height="1200" fill="url(#bg)"/>
+  <rect width="800" height="1200" fill="url(#grid)"/>
+  <rect width="800" height="1200" fill="url(#glow)"/>
+  <rect width="800" height="1200" fill="url(#glow2)"/>
+
+  <!-- network / blueprint graphic -->
+  <g stroke="#7F95FF" stroke-opacity="0.55" stroke-width="2" fill="none">
+    <path d="M140 640 L300 520 L470 580 L640 430"/>
+    <path d="M300 520 L360 380 L540 330 L640 430"/>
+    <path d="M470 580 L560 720 L700 660"/>
+    <path d="M140 640 L250 760 L420 740 L560 720"/>
+    <path d="M360 380 L470 580"/>
+    <path d="M250 760 L300 520"/>
+  </g>
+  <g stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1" fill="none" stroke-dasharray="4 8">
+    <circle cx="470" cy="560" r="230"/>
+    <circle cx="470" cy="560" r="150"/>
+  </g>
+  <g fill="#0A1033" stroke-width="3">
+    <circle cx="140" cy="640" r="9" stroke="#9C85FF"/>
+    <circle cx="300" cy="520" r="12" stroke="#5B78FF"/>
+    <circle cx="470" cy="580" r="16" stroke="#FFFFFF"/>
+    <circle cx="640" cy="430" r="11" stroke="#9C85FF"/>
+    <circle cx="360" cy="380" r="9" stroke="#5B78FF"/>
+    <circle cx="540" cy="330" r="13" stroke="#5B78FF"/>
+    <circle cx="560" cy="720" r="11" stroke="#9C85FF"/>
+    <circle cx="700" cy="660" r="8" stroke="#5B78FF"/>
+    <circle cx="250" cy="760" r="10" stroke="#5B78FF"/>
+    <circle cx="420" cy="740" r="8" stroke="#9C85FF"/>
+  </g>
+  <circle cx="470" cy="580" r="6" fill="#FFFFFF"/>
+
+  <!-- top label -->
+  <g font-family="'Plus Jakarta Sans','Inter','Helvetica Neue',Arial,sans-serif">
+    <rect x="72" y="84" width="44" height="4" rx="2" fill="url(#accent)"/>
+    <text x="132" y="93" fill="#AEB9E8" font-size="22" font-weight="700" letter-spacing="6">E-BOOK</text>
+
+    <!-- title -->
+    <text x="72" y="210" fill="url(#title)" font-size="118" font-weight="800" letter-spacing="-3">AI</text>
+    <text x="72" y="318" fill="url(#title)" font-size="104" font-weight="800" letter-spacing="-3">CAREER</text>
+    <text x="72" y="420" fill="url(#accent)" font-size="88" font-weight="800" letter-spacing="-2">BLUEPRINT</text>
+
+    <!-- subtitle -->
+    <rect x="72" y="900" width="656" height="1" fill="#FFFFFF" fill-opacity="0.18"/>
+    <text x="72" y="960" fill="#FFFFFF" font-size="36" font-weight="700" letter-spacing="-0.5">Learn AI. Build Skills.</text>
+    <text x="72" y="1008" fill="#FFFFFF" font-size="36" font-weight="700" letter-spacing="-0.5">Unlock New Opportunities.</text>
+    <text x="72" y="1110" fill="#7F8BB8" font-size="20" font-weight="600" letter-spacing="4">AI CAREER BLUEPRINT</text>
+  </g>
+</svg>
