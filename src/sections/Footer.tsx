@@ -1,6 +1,7 @@
 import { ExternalLink } from "lucide-react";
 import { Logo } from "../components/Logo";
 import { WHOP_URL } from "../config";
+import { trackCheckoutClick } from "../lib/analytics";
 
 export function Footer() {
   const year = new Date().getFullYear();
@@ -22,6 +23,8 @@ export function Footer() {
               target="_blank"
               rel="noopener noreferrer"
               data-cta="whop"
+              data-cta-location="footer"
+              onClick={() => trackCheckoutClick("footer")}
               className="inline-flex items-center gap-1.5 rounded hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-400"
             >
               Buy on Whop <ExternalLink aria-hidden="true" className="h-3.5 w-3.5" />

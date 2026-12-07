@@ -44,10 +44,10 @@ export function Navbar() {
             </li>
           ))}
         </ul>
-        <CTAButton size="md" showArrow={false} className="hidden sm:inline-flex">
+        <CTAButton location="navbar" size="md" showArrow={false} className="hidden sm:inline-flex">
           Get Instant Access
         </CTAButton>
-        <CTAButton size="md" showArrow={false} className="h-9 px-4 text-[13px] sm:hidden">
+        <CTAButton location="navbar_mobile" size="md" showArrow={false} className="h-9 px-4 text-[13px] sm:hidden">
           Get Access
         </CTAButton>
       </nav>

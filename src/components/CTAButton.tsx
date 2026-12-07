@@ -1,12 +1,15 @@
 import type { ReactNode } from "react";
 import { ArrowRight } from "lucide-react";
 import { WHOP_URL } from "../config";
+import { trackCheckoutClick } from "../lib/analytics";
 
 type Variant = "primary" | "light" | "outline" | "outline-dark";
 type Size = "md" | "lg";
 
 interface CTAButtonProps {
   children: ReactNode;
+  /** Where on the page this CTA lives — sent to Google as cta_location. */
+  location: string;
   variant?: Variant;
   size?: Size;
   className?: string;
@@ -37,6 +40,7 @@ const sizes: Record<Size, string> = {
  */
 export function CTAButton({
   children,
+  location,
   variant = "primary",
   size = "lg",
   className = "",
@@ -51,6 +55,8 @@ export function CTAButton({
       target="_blank"
       rel="noopener noreferrer"
       data-cta="whop"
+      data-cta-location={location}
+      onClick={() => trackCheckoutClick(location)}
       className={`${base} ${variants[variant]} ${sizes[size]} ${fullWidth ? "w-full" : ""} ${className}`}
     >
       <span>{children}</span>

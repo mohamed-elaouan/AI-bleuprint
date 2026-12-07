@@ -22,7 +22,7 @@ export function WhyNow() {
             lead="Artificial intelligence is becoming part of how people learn, communicate and get work done. Understanding it now gives you a stronger foundation for whatever comes next."
           />
           <Reveal className="mt-9 hidden lg:block">
-            <CTAButton>Unlock Your AI Career Blueprint</CTAButton>
+            <CTAButton location="why_now">Unlock Your AI Career Blueprint</CTAButton>
           </Reveal>
         </div>
 
@@ -43,7 +43,7 @@ export function WhyNow() {
         </ul>
 
         <Reveal className="lg:hidden">
-          <CTAButton fullWidth>Unlock Your AI Career Blueprint</CTAButton>
+          <CTAButton location="why_now_mobile" fullWidth>Unlock Your AI Career Blueprint</CTAButton>
         </Reveal>
       </div>
     </section>

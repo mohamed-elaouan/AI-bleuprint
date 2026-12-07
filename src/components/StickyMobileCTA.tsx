@@ -51,7 +51,7 @@ export function StickyMobileCTA() {
           <p className="truncate text-xs text-[#9AA3B8]">Digital e-book · via Whop</p>
         </div>
         <div className={show ? "" : "invisible"}>
-          <CTAButton size="md" showArrow={false} className="h-11 px-4">
+          <CTAButton location="sticky_mobile" size="md" showArrow={false} className="h-11 px-4">
             Get Instant Access
           </CTAButton>
         </div>

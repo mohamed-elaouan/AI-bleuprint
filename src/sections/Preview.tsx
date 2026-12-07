@@ -52,12 +52,12 @@ export function Preview() {
         <div className="mt-8 grid grid-cols-2 gap-3 lg:grid-cols-4">
           {details.map(({ icon: Icon, label, value }, i) => (
             <Reveal key={label} delay={i * 0.05}>
-              <div className="flex h-full items-center gap-3 rounded-2xl border border-line bg-white p-4 shadow-sm">
+              <div className="flex h-full flex-col items-start gap-2.5 rounded-2xl border border-line bg-white p-4 shadow-sm sm:flex-row sm:items-center sm:gap-3">
                 <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-brand-50 text-brand-600">
                   <Icon aria-hidden="true" className="h-5 w-5" />
                 </span>
                 <div className="min-w-0">
-                  <p className="text-xs font-medium uppercase tracking-wide text-muted">{label}</p>
+                  <p className="text-[11px] font-medium uppercase tracking-wide text-muted sm:text-xs">{label}</p>
                   <p className="font-display text-sm font-bold text-ink sm:text-[15px]">{value}</p>
                 </div>
               </div>
@@ -66,7 +66,7 @@ export function Preview() {
         </div>
 
         <Reveal className="mt-10 flex justify-center">
-          <CTAButton>Get Your AI Career Blueprint</CTAButton>
+          <CTAButton location="preview">Get Your AI Career Blueprint</CTAButton>
         </Reveal>
       </div>
     </section>

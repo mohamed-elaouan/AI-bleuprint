@@ -3,6 +3,7 @@ import { Accordion } from "../components/Accordion";
 import { Reveal } from "../components/Reveal";
 import { SectionHeading } from "../components/SectionHeading";
 import { WHOP_URL } from "../config";
+import { trackCheckoutClick } from "../lib/analytics";
 import { faqs } from "../content";
 
 export function FAQ() {
@@ -26,6 +27,8 @@ export function FAQ() {
               target="_blank"
               rel="noopener noreferrer"
               data-cta="whop"
+              data-cta-location="faq"
+              onClick={() => trackCheckoutClick("faq")}
               className="inline-flex items-center gap-1 rounded font-semibold text-brand-600 underline-offset-4 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-400"
             >
               View the official Whop product page

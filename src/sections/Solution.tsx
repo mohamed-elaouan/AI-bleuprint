@@ -45,7 +45,7 @@ export function Solution() {
           </ul>
 
           <Reveal className="mt-9">
-            <CTAButton>Start Learning AI Today</CTAButton>
+            <CTAButton location="solution">Start Learning AI Today</CTAButton>
           </Reveal>
         </div>
       </div>

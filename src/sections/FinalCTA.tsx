@@ -22,7 +22,7 @@ export function FinalCTA() {
             Blueprint.
           </p>
           <div className="mt-9 flex flex-col items-center gap-4 sm:flex-row sm:justify-center lg:justify-start">
-            <CTAButton className="w-full sm:w-auto">Get Your AI Career Blueprint Today</CTAButton>
+            <CTAButton location="final" className="w-full sm:w-auto">Get Your AI Career Blueprint Today</CTAButton>
           </div>
           <p className="mt-5 flex items-center justify-center gap-1.5 text-[13px] text-[#8F99B3] lg:justify-start">
             <ShieldCheck aria-hidden="true" className="h-4 w-4 text-brand-300" />
