@@ -22,3 +22,5 @@ export const COVER = {
 
 export const PRODUCT_NAME = "AI Career Blueprint";
 export const PRODUCT_TAGLINE = "Learn AI, Build Skills, Unlock New Opportunities";
+
+export const META_PIXEL_ID = "4124097951226791";

@@ -18,11 +18,13 @@ npm run check:links  # server-renders the page and verifies every link / Whop CT
 
 Deploy: upload `dist/` to any static host (Netlify, Vercel, Cloudflare Pages, Whop-linked domain, etc.).
 
-## Analytics / Google Ads
+## Analytics (Google Ads & Meta Pixel)
 
-- Google tag (GTM container `GTM-T2P39WPT`) is installed in `index.html`.
-- Every Whop CTA click pushes `{ event: "begin_checkout", cta_location, link_url, item_name }` to `dataLayer`
-  (see `src/lib/analytics.ts`). In GTM, use a **Custom Event** trigger `begin_checkout` for the Google Ads conversion tag.
+- **Google tag** (GTM container `GTM-T2P39WPT`) is installed in `index.html`.
+- **Meta Pixel** (`4124097951226791`) is installed in `index.html` and fires `PageView` + `ViewContent` on page load.
+- Every Whop CTA click calls `trackCheckoutClick(location)` in `src/lib/analytics.ts`, which notifies both platforms:
+  - Google `dataLayer`: `{ event: "begin_checkout", cta_location, link_url, item_name }` (use a **Custom Event** trigger `begin_checkout` in GTM).
+  - Meta Pixel: `fbq("track", "InitiateCheckout", { content_name, content_type: "product", content_category: "E-book", num_items: 1, cta_location })`.
 - New purchase buttons must use `<CTAButton location="…">` so they are tracked automatically.
 
 ## ⚠️ Before going live
