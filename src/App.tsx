@@ -5,6 +5,7 @@ import { FAQ } from "./sections/FAQ";
 import { FinalCTA } from "./sections/FinalCTA";
 import { Footer } from "./sections/Footer";
 import { Hero } from "./sections/Hero";
+import { InsideEbook } from "./sections/InsideEbook";
 import { Preview } from "./sections/Preview";
 import { Problem } from "./sections/Problem";
 import { Solution } from "./sections/Solution";
@@ -25,6 +26,7 @@ export default function App() {
         <Hero />
         <Problem />
         <Solution />
+        <InsideEbook />
         <WhatYouGet />
         <Audience />
         <WhyNow />

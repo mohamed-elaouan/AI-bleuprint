@@ -3,7 +3,7 @@ import { CTAButton } from "./CTAButton";
 import { Logo } from "./Logo";
 
 const links = [
-  { href: "#inside", label: "What's inside" },
+  { href: "#whats-inside", label: "What's inside" },
   { href: "#who", label: "Who it's for" },
   { href: "#faq", label: "FAQ" },
 ];

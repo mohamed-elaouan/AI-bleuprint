@@ -3,7 +3,7 @@ import { ArrowRight } from "lucide-react";
 import { WHOP_URL } from "../config";
 import { trackCheckoutClick } from "../lib/analytics";
 
-type Variant = "primary" | "light" | "outline" | "outline-dark";
+type Variant = "primary" | "light" | "outline" | "outline-dark" | "electric";
 type Size = "md" | "lg";
 
 interface CTAButtonProps {
@@ -27,6 +27,9 @@ const variants: Record<Variant, string> = {
   light: "bg-white text-ink shadow-lift hover:bg-brand-50 hover:-translate-y-0.5 focus-visible:ring-offset-ink",
   outline: "border border-line bg-white text-ink hover:border-brand-300 hover:text-brand-600",
   "outline-dark": "border border-white/15 bg-white/5 text-white hover:bg-white/10 focus-visible:ring-offset-ink",
+  /* Navy text on electric blue keeps AA contrast (~5.9:1); white text would fail. */
+  electric:
+    "bg-[#4D8DFF] text-[#0B1437] shadow-[0_10px_30px_-8px_rgba(77,141,255,0.7)] hover:bg-[#6A9FFF] hover:-translate-y-0.5 focus-visible:ring-offset-[#0B1437]",
 };
 
 const sizes: Record<Size, string> = {

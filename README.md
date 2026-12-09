@@ -39,12 +39,15 @@ Deploy: upload `dist/` to any static host (Netlify, Vercel, Cloudflare Pages, Wh
 
 ## Structure
 
+> **"What's Inside the eBook"** lives in `src/sections/InsideEbook.tsx` (`#whats-inside`). All its copy is at the top of that file;
+> change the closing button label via `CTA_LABEL`. Its CTA uses `CTAButton variant="electric"` (tracked as `inside_ebook`).
+
 ```
 src/
   config.ts            WHOP_URL + cover image (single source of truth)
   content.ts           All section copy (problems, benefits, audiences, FAQ…)
   components/          CTAButton, BookMockup (CSS 3D), Navbar, StickyMobileCTA, Accordion, Reveal, SectionHeading, Logo
-  sections/            Hero → Problem → Solution → WhatYouGet → Audience → WhyNow → Preview → FAQ → FinalCTA → Footer
+  sections/            Hero → Problem → Solution → InsideEbook → WhatYouGet → Audience → WhyNow → Preview → FAQ → FinalCTA → Footer
 scripts/
   check-links.mjs      Link audit (exact Whop URL, target=_blank, rel=noopener, no broken anchors)
   render.tsx           SSR render used by the link audit
